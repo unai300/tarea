@@ -1,0 +1,10 @@
+import random
+n = int(input("ingrese un numero"))
+i = random.randint(1, 20)
+while True:
+    if n < i:
+        print("el numero de la compu es mayor")
+    elif n > i:
+        print("el numero de la compu es menor")
+    else:
+        break
