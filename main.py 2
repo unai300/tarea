@@ -1,0 +1,4 @@
+nombre = input("escribe tu nombre: ")
+print("*********")
+print("*",nombre,"*")
+print("*********")
